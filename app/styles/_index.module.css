@@ -179,10 +179,15 @@
     transform: translateY(8px);
     filter: blur(8px);
   }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
 }
 
 .animateEnter {
-  animation: enter 600ms cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  animation: enter 600ms cubic-bezier(0.25, 0.46, 0.45, 0.94) backwards;
   animation-delay: calc(var(--delay, 80ms) * var(--stagger, 0));
 }
 
